@@ -30,6 +30,6 @@
 
 Releases are git tags served through the Go module proxy and checksum database. No registry token is stored in the repository.
 
-Supply-chain controls: standard library only, `go.sum` verification, `govulncheck` in the local gates, Dependabot weekly updates, actions pinned by commit SHA, and minimal workflow permissions. `gitleaks` runs locally and in CI, and `.env` files are git-ignored.
+Supply-chain controls: standard library only, `go.sum` verification, `govulncheck` in the local gates, actions pinned by commit SHA, and minimal workflow permissions. `gitleaks` runs locally and in CI, and `.env` files are git-ignored.
 
 To report a suspected vulnerability, contact the maintainer privately and do not open a public issue.
